@@ -1,0 +1,6 @@
+# Google AdSense ads.txt
+# Replace `pub-0000000000000000` below with your real AdSense publisher ID
+# found in AdSense > Account > Settings > Account information.
+# Uncomment the line below before submitting your site for AdSense review:
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,6 @@
+{
+  "name": "Codefield",
+  "description": "Practical, in-depth technical tutorials on React, TypeScript, web performance, and Linux cloud deployment built for fast static publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
